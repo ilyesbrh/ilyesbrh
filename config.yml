@@ -1,0 +1,71 @@
+username: ilyesbrh
+
+profile:
+  name: "Ilies Bourouh"
+  tagline: "Fullstack Developer · Paris"
+  philosophy: "I build fast, beautiful, interactive products for the web."
+
+galaxy_arms:
+  - name: "Frontend"
+    items: ["Angular", "React", "TypeScript", "RxJS", "Tailwind"]
+    also: ["HTML", "CSS", "SCSS", "Vue"]
+  - name: "Backend"
+    items: ["NestJS", "Node.js", ".NET", "FastAPI", "GraphQL", "PostgreSQL", "MongoDB"]
+    also: ["C#", "PHP", "Python", "Rust", "EJS"]
+  - name: "Mobile & Cloud"
+    items: ["Flutter", "GCP", "AWS", "Docker", "Kubernetes", "Terraform"]
+    also: ["Java", "Dart", "C", "C++", "Kotlin", "Swift", "Objective-C"]
+
+projects:
+  - repo: "ilyesbrh/twistedFate-belote"
+    arm: 0
+  - repo: "ilyesbrh/myPortfolio"
+    arm: 0
+
+links:
+  - {id: portfolio, label: "Portfolio", note: "see the work"}
+  - {id: linkedin, label: "LinkedIn", note: "ilies-bourouh"}
+  - {id: email, label: "Email", note: "say hello"}
+
+products:
+  - id: kafaa
+    name: "Kafaa"
+    kind: "Recruitment SaaS"
+    text: "Turns CVs into structured candidate data and client-branded documents."
+    stack: "React · FastAPI · PostgreSQL"
+    site: "kafaa.fr"
+    hues: [0.74, 0.55]
+  - id: camio
+    name: "Camio"
+    kind: "Logistics marketplace"
+    text: "Shippers post a load and name their price, carriers take it there."
+    stack: "Angular · GraphQL · NestJS"
+    site: "camio.app"
+    hues: [0.99, 0.07]
+  - id: belote
+    name: "Belote"
+    kind: "Realtime multiplayer"
+    text: "A mobile-first card game: solo against bots, private rooms or matchmaking."
+    stack: "React · Fastify · WebSockets"
+    site: "play now"
+    hues: [0.34, 0.12]
+  - id: atome
+    name: "Atome Core"
+    kind: "Pharma ordering app"
+    text: "Pharmacists browse the medicine catalogue, order online and follow orders live."
+    stack: "Flutter · Angular · .NET"
+    site: "Google Play"
+    hues: [0.93, 0.68]
+
+theme:
+  dark: "aurora"
+  light: "aurora"
+light_files: false
+motion: true
+
+stats:
+  metrics: []
+
+languages:
+  exclude: ["C", "HTML", "CSS", "SCSS", "Makefile", "Shell", "PowerShell", "M4", "EJS", "Objective-C"]
+  max_display: 8
